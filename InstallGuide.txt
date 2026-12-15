@@ -1,0 +1,17 @@
+1)
+Install the .NET10 SDK from: https://dotnet.microsoft.com/en-us/download
+Check with dotnet --version
+
+2)
+Install VSCode or use an IDE of your choice.
+This project contains a .vscode setting that
+shows the default solution: GameCharData.slnx
+If using VSCode, download the C# extension.
+
+3)
+Open this folder with VSCode or your IDE.
+Using the terminal in this folder,
+type: "dotnet test" [enter] to run the tests.
+
+
+
